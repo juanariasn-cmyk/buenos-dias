@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buenos días mi amor ☀️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    height:100vh;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(#0b1d2a, #ff9966);
+    animation: skyChange 12s ease forwards;
+    color:white;
+}
+
+/* Animación cielo amanecer */
+@keyframes skyChange{
+    0%{background:linear-gradient(#0b1d2a, #1c2b4a);}
+    50%{background:linear-gradient(#ff9966, #ff5e62);}
+    100%{background:linear-gradient(#87ceeb, #ffe29f);}
+}
+
+/* Sol */
+.sun{
+    position:absolute;
+    bottom:-150px;
+    width:180px;
+    height:180px;
+    background: radial-gradient(circle, #fff 0%, #ffd000 60%);
+    border-radius:50%;
+    box-shadow:0 0 80px 30px rgba(255,208,0,0.5);
+    animation: riseSun 10s ease forwards;
+}
+
+@keyframes riseSun{
+    to{bottom:60%;}
+}
+
+/* Nubes */
+.cloud{
+    position:absolute;
+    background:white;
+    border-radius:50px;
+    opacity:0.7;
+    filter:blur(2px);
+    animation: moveClouds 60s linear infinite;
+}
+
+.cloud1{width:200px;height:60px;top:20%;left:-250px;}
+.cloud2{width:250px;height:70px;top:35%;left:-300px; animation-delay:10s;}
+.cloud3{width:180px;height:50px;top:50%;left:-200px; animation-delay:20s;}
+
+@keyframes moveClouds{
+    to{transform:translateX(150vw);}
+}
+
+/* Tarjeta mensaje */
+.card{
+    position:relative;
+    background:rgba(255,255,255,0.15);
+    padding:50px;
+    border-radius:25px;
+    backdrop-filter:blur(15px);
+    box-shadow:0 0 60px rgba(0,0,0,0.5);
+    text-align:center;
+    max-width:90%;
+    animation: fadeIn 3s ease;
+    z-index:10;
+}
+
+h1{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+p{
+    font-size:20px;
+    line-height:1.8;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(40px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+.heart{
+    font-size:60px;
+    margin-bottom:15px;
+    animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.2);}
+    100%{transform:scale(1);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="sun"></div>
+
+<div class="cloud cloud1"></div>
+<div class="cloud cloud2"></div>
+<div class="cloud cloud3"></div>
+
+<div class="card">
+    <div class="heart">☀️🩵</div>
+    <h1>Buenos días, mi amor</h1>
+    <p>
+        Que este nuevo día te regale sonrisas,<br>
+        tranquilidad y muchas razones para ser feliz.<br><br>
+        Despierta sabiendo que alguien aquí<br>
+        piensa en ti desde que abre los ojos. 🌤️<br><br>
+        <strong>Te quierooo 🩵</strong>
+    </p>
+</div>
+
+</body>
+</html>
